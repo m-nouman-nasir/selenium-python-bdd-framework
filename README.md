@@ -36,7 +36,7 @@ Python · Selenium WebDriver · Behave · webdriver-manager · Allure · Git
 ## 📁 Project structure
 
 ```
-Selenium-BDD-with-POM/
+selenium-python-bdd-framework/
 ├── Features/            # Gherkin .feature files and page objects
 ├── Steps/               # Step definitions
 ├── configurations/
@@ -50,8 +50,8 @@ Selenium-BDD-with-POM/
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/noumannasir63/Selenium-BDD-with-POM.git
-cd Selenium-BDD-with-POM
+git clone https://github.com/noumannasir63/selenium-python-bdd-framework.git
+cd selenium-python-bdd-framework
 pip install -r requirements.txt
 ```
 
