@@ -80,4 +80,4 @@ allure serve allure-results
 ## 👤 Author
 
 **Muhammad Nouman Nasir** — Senior QA Engineer · QA Automation · SDET
-[LinkedIn](https://www.linkedin.com/in/muhammad-nouman-nasir)
+[LinkedIn](https://www.linkedin.com/in/muhammad-nouman-nasir) · [Portfolio](https://m-nouman-nasir.github.io)
